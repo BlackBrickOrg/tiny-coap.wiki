@@ -1,4 +1,4 @@
-
+```
 __tcoap_error tcoap_tx_data(__tcoap_handle * const handle, const uint8_t *buf, const uint32_t len)
 {
     (void)handle;
@@ -23,3 +23,4 @@ __tcoap_error tcoap_wait_event(__tcoap_handle * const handle, const uint32_t tim
         return TCOAP_TIMEOUT_ERROR;
     }
 }
+```

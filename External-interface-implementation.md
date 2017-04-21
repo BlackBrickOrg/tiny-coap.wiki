@@ -15,7 +15,7 @@ __tcoap_error tcoap_wait_event(__tcoap_handle * const handle, const uint32_t tim
 {
     uint32_t err;
 
-    err = rtos_wait_event(TCOAP_DATA_DID_RECEIVE_EVENTGR, timeout);
+    err = rtos_wait_event(TCOAP_DATA_DID_RECEIVE_EVENTGR, timeout_ms);
 
     if (err == RTOS_OK) {
         return TCOAP_OK;

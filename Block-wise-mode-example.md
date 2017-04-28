@@ -1,6 +1,9 @@
 ```
 
 /*
+ * @brief Example for block-wise.
+ *        Get a configuration from server and write it to the flash memory.
+ *
  * @Author:  Serge Maslyakov
  * @Created: 27 Apr 2017
  *

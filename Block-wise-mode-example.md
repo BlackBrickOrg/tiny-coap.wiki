@@ -1,3 +1,5 @@
+```
+
 /*
  * @Author:  Serge Maslyakov
  * @Created: 27 Apr 2017
@@ -115,3 +117,6 @@ static bool write_config(const tcoap_data * const data, const uint32_t shift)
 {
     return cfg_write_raw_config(data->buf, data->len, shift);
 }
+
+
+```
